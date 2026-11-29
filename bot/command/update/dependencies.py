@@ -30,6 +30,7 @@ from bot.deps.dlp_bot import DLPBotDependenciesUpdater
 from bot.deps.ejs import (
     EJSDependenciesUpdater,
     EJSProject,
+    EJSPythonDependenciesUpdater,
 )
 from bot.deps.python import PythonProject
 from bot.deps.yt_dlp import YTDLPDependenciesUpdater
@@ -76,7 +77,7 @@ PROJECTS: dict[str, type[Project]] = {
 UPDATERS: dict[str, type[DependenciesUpdater]] = {
     'dlp-bot': DLPBotDependenciesUpdater,
     'ejs': EJSDependenciesUpdater,
-    'ejs[python]': DLPBotDependenciesUpdater,
+    'ejs[python]': EJSPythonDependenciesUpdater,
     'Pyinstaller-Builds': DLPBotDependenciesUpdater,
     'yt-dlp': YTDLPDependenciesUpdater,
 }
