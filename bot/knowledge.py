@@ -42,6 +42,7 @@ SERVICED_REPOS: dict[str, dict[str, typing.Any]] = {
         'commit_prefix': None,
         'commit_addendum': None,
         'services': ['ejs-python'],
+        'duplicate': True,
     },
     'protobug': {
         'forge': 'github',
