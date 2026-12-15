@@ -153,6 +153,9 @@ PYTHON_PACKAGES: dict[str, dict[str, str]] = {
         'repo': 'pyinstaller',
         'changelog_name': 'CHANGES.html',
         'changelog_url': 'https://pyinstaller.org/en/stable/CHANGES.html',
+        # We can no longer build our own PyInstaller for win32, so manually pin to the last release
+        'browser_download_url': 'https://github.com/yt-dlp/Pyinstaller-Builds/releases/download/2026.12.14.232620/pyinstaller-6.22.3-py3-none-win32.whl',
+        'digest': 'sha256:8709e04c742ba2d291af486303a6528ab0a6c73235f56ccd8030ab53073be14e',
     },
     'pyinstaller[win_arm64]': {
         'owner': 'pyinstaller',
